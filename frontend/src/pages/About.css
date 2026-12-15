@@ -1,0 +1,104 @@
+/* ================================================================
+   PNEUMONET — About Page
+   ================================================================ */
+.about-page { padding: 3rem 0 5rem; }
+
+.about-hero {
+  text-align: center; max-width: 680px; margin: 0 auto 3.5rem;
+}
+.about-eyebrow {
+  display: inline-flex; align-items: center; gap: 0.4rem;
+  padding: 0.28rem 0.9rem;
+  background: var(--purple-50); border: 1px solid var(--purple-100);
+  border-radius: var(--r-pill);
+  font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+  text-transform: uppercase; color: var(--purple-700);
+  margin-bottom: 1.1rem;
+}
+.about-hero h1 {
+  font-family: var(--font-display);
+  font-size: clamp(1.8rem, 4vw, 2.8rem);
+  color: var(--purple-900); margin-bottom: 0.75rem;
+  line-height: 1.15;
+}
+.about-hero p {
+  font-size: 1rem; color: var(--text-muted); line-height: 1.7;
+}
+
+/* Content sections */
+.about-sections { display: flex; flex-direction: column; gap: 1.5rem; max-width: 900px; margin: 0 auto; }
+
+.about-card {
+  background: var(--surface-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-xl);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+}
+
+.about-card-header {
+  display: flex; align-items: center; gap: 0.75rem;
+  padding: 1rem 1.5rem;
+  background: var(--ivory-light); border-bottom: 1px solid var(--border);
+}
+.about-card-icon {
+  width: 36px; height: 36px; border-radius: var(--r-sm);
+  background: linear-gradient(135deg, var(--purple-800), var(--purple-600));
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.about-card-header h2 {
+  font-size: 1rem; font-weight: 700; color: var(--purple-900);
+}
+
+.about-card-body { padding: 1.5rem; }
+.about-card-body p {
+  font-size: 0.9rem; color: var(--text-body); line-height: 1.75;
+  margin-bottom: 1rem;
+}
+.about-card-body p:last-child { margin-bottom: 0; }
+
+/* Symptoms list */
+.symptoms-list { display: flex; flex-direction: column; gap: 0.5rem; margin-top: 1rem; }
+.symptom-item {
+  display: flex; align-items: flex-start; gap: 0.65rem;
+  padding: 0.6rem 0.85rem;
+  background: var(--ivory-light); border: 1px solid var(--border);
+  border-radius: var(--r-sm);
+  font-size: 0.85rem; color: var(--text-body);
+}
+.symptom-dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--purple-500); flex-shrink: 0; margin-top: 4px;
+}
+
+/* Tech grid */
+.tech-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem;
+  margin-top: 1.25rem;
+}
+@media (max-width: 640px) { .tech-grid { grid-template-columns: 1fr; } }
+
+.tech-card {
+  background: var(--ivory-light);
+  border: 1px solid var(--border);
+  border-radius: var(--r-lg); padding: 1.25rem;
+  transition: all var(--t-base) var(--ease);
+  border-top: 3px solid var(--purple-500);
+}
+.tech-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.tech-card h4 { font-size: 0.88rem; color: var(--purple-800); margin-bottom: 0.6rem; }
+.tech-card p  { font-size: 0.8rem;  color: var(--text-muted); line-height: 1.65; margin: 0; }
+
+/* Disclaimer card */
+.disclaimer-card {
+  background: var(--err-50); border: 1px solid #fca5a5;
+  border-left: 4px solid var(--err-500);
+}
+.disclaimer-card .about-card-header { background: var(--err-50); border-color: #fca5a5; }
+.disclaimer-card .about-card-icon { background: linear-gradient(135deg, var(--err-700), var(--err-500)); }
+.disclaimer-text {
+  font-size: 0.875rem !important;
+  color: var(--err-700) !important;
+  font-weight: 500;
+}
